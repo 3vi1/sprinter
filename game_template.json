@@ -1,0 +1,13 @@
+{
+    "name":"<game title>",
+    "nb_players":"<number of players>",
+    "editor":"<Developer Name Here>",
+    "year":"<Release Year>",
+    "description": {
+        "en": "<description in English>",
+        "fr": "<description in French>",
+        "es": "<description in Spanish>",
+        "de": "<description in German>",
+        "it": "<description in Italian>"
+    }
+}

@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output directory
+output/
+
+# ROMs directory
+roms/
+roms.clean/
+test_roms/
+
+# Checkpoint file
+checkpoint.json
+
+# Asset cache
+asset_cache.json
+
+# Log files
+cfg_generation.log
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
