@@ -129,7 +129,7 @@ TARGET_DIMENSIONS = {
 
 def sanitize_filename(name: str) -> str:
     """Sanitize filename by replacing invalid characters with underscores."""
-    invalid_chars = '/\\:*?"<>|&'
+    invalid_chars = '/\\:*?"<>|'
     sanitized = name
     for char in invalid_chars:
         sanitized = sanitized.replace(char, '_')
