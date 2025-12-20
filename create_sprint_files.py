@@ -133,7 +133,7 @@ def sanitize_filename(name: str) -> str:
     sanitized = name
     for char in invalid_chars:
         sanitized = sanitized.replace(char, '_')
-    sanitized = sanitized.replace(' ', '_')
+    # Keep spaces in the filename
     return sanitized
 
 
